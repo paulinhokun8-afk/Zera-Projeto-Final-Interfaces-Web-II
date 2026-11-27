@@ -1,0 +1,96 @@
+ 
+
+
+{
+
+    "projeto": "Zera",
+
+    "descricao": "Sistema de Controle de Gastos",
+ 
+    "usuario": {
+
+        "nome": "",
+
+        "moeda": "BRL"
+
+    },
+ 
+    "categorias": [
+
+        "Moradia",
+
+        "Alimentação",
+
+        "Transporte",
+
+        "Educação",
+
+        "Lazer",
+
+        "Saúde",
+
+        "Salário",
+
+        "Outros"
+
+    ],
+ 
+    "movimentacoes": [
+
+        {
+
+            "id": 1,
+
+            "descricao": "Conta de internet",
+
+            "tipo": "despesa",
+
+            "categoria": "Moradia",
+
+            "valor": 99.90,
+
+            "vencimento": "2026-12-10",
+
+            "status": "normal"
+
+        },
+
+        {
+
+            "id": 2,
+
+            "descricao": "Salário",
+
+            "tipo": "receita",
+
+            "categoria": "Salário",
+
+            "valor": 1500.00,
+
+            "vencimento": "2026-12-05",
+
+            "status": "normal"
+
+        }
+
+    ],
+ 
+    "configuracoes": {
+
+        "dias_alerta": 3,
+
+        "cores": {
+
+            "vencido": "vermelho",
+
+            "proximo": "amarelo",
+
+            "normal": "azul"
+
+        }
+
+    }
+
+}
+
+ 
